@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>string in js</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" />
+</head>
+
+<body>
+    <h1 class="text-center text-dark bg-primary py-2 text-white">
+        operations on strings in javascript
+    </h1>
+    <div class="container my-4 ">
+        <div class="form-floating w-50 mx-auto">
+            <textarea class="form-control" placeholder="add a paragraph" id="floatingTextarea2"
+                style="height: 100px"></textarea>
+            <label for="floatingTextarea2">Comments</label>
+        </div>
+    </div>
+    <div class="container bg-primary w-50 text-white p-1 fw-bold" style="height: 8rem;" id="result">
+        Result
+    </div>
+    <div class="container w-50 my-4 mx-auto">
+        <div class="row mx-auto">
+            <div class="col">
+                <div class="btn btn-outline-dark m-2" onclick="toCapitalise()">capatalise</div><br>
+                <div class="btn btn-outline-dark m-2" onclick="countVowel()">count vowels</div><br>
+                <div class="btn btn-outline-dark m-2" onclick="countConsonants()">count consonents</div><br>
+                <div class="btn btn-outline-dark m-2" onclick="extractFirstWord()">extract first word</div><br>
+            </div>
+            <div class="col">
+                <div class="btn btn-outline-dark m-2" onclick="convertSmall()">convert to small case</div><br>
+                <div class="btn btn-outline-dark m-2" onclick="convertTitleCase()">convert to title case</div><br>
+                <div class="btn btn-outline-dark m-2" onclick="countSpaces()">count spaces</div><br>
+                <div class="btn btn-outline-dark m-2" onclick="countNewLines() ">count new lines</div><br>
+            </div>
+            <div class="col">
+                <div class="btn btn-outline-dark m-2" onclick="replaceSpacesWithHyphen()">replace all spaces with hypens</div><br>
+                <div class="btn btn-outline-dark m-2" onclick="sortthewords()">sort the words</div><br>
+                <div class="btn btn-outline-dark m-2" onclick="reverseTheChars()">reverse the characters</div><br>
+                <div class="btn btn-outline-dark m-2" onclick="palindromCheck () ">check the pilandrome</div><br>
+            </div>
+            <div class="col"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
